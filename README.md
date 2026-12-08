@@ -1,4 +1,4 @@
-# Geographic Scale-Guided Multiscale Graph Learning for Remote Sensing Scene Classification
+# Frozen DINOv3 + GSD-guided multiscale GNN
 
 Cropped RGB images -> frozen DINOv3 features -> three-scale GNN -> scene classification.
 

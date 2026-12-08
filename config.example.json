@@ -1,0 +1,31 @@
+{
+  "data": {
+    "images": "data/crops.jsonl",
+    "features": "data/features/index.jsonl",
+    "cache_dir": "data/features",
+    "output_dir": "runs/default"
+  },
+  "encoder": {
+    "repository": "external/dinov3",
+    "weights": "weights/model.safetensors",
+    "expected_repository_commit": "6876159a11b4df116f30f667f8c9888617df0751",
+    "expected_weights_sha256": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179",
+    "tile_batch_size": 8,
+    "device": "cuda:0",
+    "amp": "bfloat16"
+  },
+  "training": {
+    "seed": 42,
+    "epochs": 40,
+    "learning_rate": 0.0006,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "class_weight": "sqrt_inv",
+    "max_scenes": 64,
+    "max_padded_nodes": 80000,
+    "max_padding_ratio": 2.0,
+    "workers": 2,
+    "device": "cuda:0",
+    "amp": "bfloat16"
+  }
+}
